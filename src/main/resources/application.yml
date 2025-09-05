@@ -1,0 +1,5 @@
+spring:
+  application:
+    name: ShardingProxy
+mybatis-plus:
+  mapper-locations: classpath*:/mapper/*.xml
