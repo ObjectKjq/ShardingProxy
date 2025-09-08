@@ -1,5 +1,11 @@
 spring:
   application:
-    name: ShardingProxy
+    name: ShardingJDBC
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://192.168.50.41:3308/test
+    username: root
+    password: root
+
 mybatis-plus:
   mapper-locations: classpath*:/mapper/*.xml
